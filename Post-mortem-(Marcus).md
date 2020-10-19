@@ -46,3 +46,8 @@ Vissa delar av arbetet gjorde Malte på egen hand, såsom optimering och multith
 
 ### Sammanfattning
 
+Detta har varit ett nyttigt och lärorikt arbete för mig. Jag lärde mig hur man ritar upp klassdiagram och hur de kan hjälpa en att få en tydligare bild av logistiken inom ett program. Jag fick mer erfarenhet med objektorienterad programmering och lärde mig särskilt hur man skickar information mellan olika klasser. Jag förstår nu mer konkret hur OOP går till, hur man ska tänka och fördelarna med det. Jag fick också lite erfarenhet av att samarbeta med någon i ett och samma repository, något som jag lärt mig att inte vara rädd för (git-konflikter är oftast inte så läskiga som jag trodde).
+
+Jag tyckte till en början att Conway's Game of Life var överväldigande komplext, men jag insåg genom metodiskt planeringsarbete att det inte är så farligt om man bryter ner det på rätt sätt. Jag är nöjd med slutprodukten (jag tror att Malte är det också, men [du kan verifiera det här](https://github.com/Mafrans/GameOfLife/wiki/Post-mortem-(Malte))). Den följer spelets regler, har ganska bra prestanda och visas korrekt. Det enda som saknas är en klocka som automatiskt avancerar simulationen med jämna tidsintervall samt möjligheten att starta och pausa den klockan. Information om den nuvarande generationen i fönstrets titelrad hade också varit lämpligt.
+
+Jag ser fram emot att fortsätta arbeta med objektorienterad programmering och bli mer bekväm med att använda det i problemlösning och implementation.
