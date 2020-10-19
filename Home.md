@@ -7,4 +7,4 @@
 
 **Eller vill du se vårt fina klassdiagram? 📊**
 
-[Klicka här](https://raw.githubusercontent.com/Mafrans/GameOfLife/master/class-diagram.png)
+Bilden är typ jättestor, så du måste [öppna den med den här länken](https://raw.githubusercontent.com/Mafrans/GameOfLife/master/class-diagram.png)
