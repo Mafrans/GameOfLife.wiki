@@ -23,7 +23,7 @@ I vår implementation heter reglerna _Reproduction Rule_, _Overpopulation Rule_ 
 
 Projektets planeringsarbete började med att vi identifierade väsentliga delar från den engelska Wikipedia-artikelns beskrivning av spelet. Substantiv var möjliga klasskandidater eller attribut, verb var kandidater till metoder. Sedan rangordnade vi kandidaterna och avgjorde vilka som är centrala klasser (ex. _cell_, _grid_, _rule_) och vilka som är attribut till klasserna (ex. _state_, _step_, _neighbor_).
 
-Sedan avgjorde vi vilken relation de olika klasserna behöver ha, vilken klass som har vilka metoder och hur information skickas mellan klasserna. Denna relation redovisades i ett klassdiagram på diagrams.net.
+Sedan avgjorde vi vilken relation de olika klasserna behöver ha, vilken klass som har vilka metoder och hur information skickas mellan klasserna. Denna relation redovisades i ett [klassdiagram](https://raw.githubusercontent.com/Mafrans/GameOfLife/master/class-diagram.png) med hjälp av diagrams.net.
 
 ### Positiva erfarenheter
 
