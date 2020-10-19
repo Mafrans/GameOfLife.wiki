@@ -23,7 +23,7 @@ Conway's Game of Life är en simulering som startar med ett slumpgenererat tvåd
 
 Projektets planeringsarbete började med att vi identifierade väsentliga delar från den engelska Wikipedia-artikelns beskrivning av spelet. Substantiv var möjliga klasskandidater eller attribut, verb var kandidater till metoder. Sedan rangordnade vi kandidaterna och avgjorde vilka som är centrala klasser (ex. _cell_, _grid_, _rule_) och vilka som är attribut till klasserna (ex. _state_, _step_, _neighbor_).
 
-Sedan avgjorde vi vilken relation de olika klasserna behöver ha, vilken klass som har vilka metoder, hur information skickas mellan klasserna och vilken klass varje nödvändigt attribut hör till. Allt detta visualiserades i ett [klassdiagram](https://raw.githubusercontent.com/Mafrans/GameOfLife/master/class-diagram.png) med hjälp av diagrams.net. Vi utgick sedan efter detta diagram när vi programmerade och implementerade dem metodiskt en efter en.
+Sedan avgjorde vi vilken relation de olika klasserna behöver ha, vilken klass som har vilka metoder, hur information skickas mellan klasserna och vilken klass varje nödvändigt attribut hör till. Vi gjorde en mindmap på en whiteboard-tavla och överförde sedan strukturen i ett [klassdiagram](https://raw.githubusercontent.com/Mafrans/GameOfLife/master/class-diagram.png) med hjälp av [diagrams.net](https://www.diagrams.net/). Vi utgick sedan efter detta diagram när vi programmerade och implementerade dem metodiskt en efter en.
 
 Detta projekt var en övning i objektorienterad programmering, vilket vi använder oss av bland annat eftersom
 * det låter oss bryta isär koden i modulära, abstrakta och mer lättlästa delar
